@@ -118,7 +118,7 @@ I especially enjoy projects where the technical side and visual direction have t
     src="./assets/top-languages.svg"
     width="300"
     height="190"
-    alt="Most Used Languages: TypeScript 78.15%, JavaScript 17.48%, and six other languages"
+    alt="Most Used Languages: TypeScript 80.15%, JavaScript 15.48%, and six other languages"
   />
 </p>
 
